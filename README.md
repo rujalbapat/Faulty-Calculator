@@ -1,9 +1,9 @@
 # Faulty Calculator
 
-A beginner JavaScript project that randomly performs incorrect calculations 10% of the time.
+A JavaScript project that randomly performs incorrect calculations 10% of the time.
 
 ## How it works
- 90% probability of crrect calculations.
+ 90% probability of correct calculations.
  10% probability of faulty calculations.
 
 ## Features
