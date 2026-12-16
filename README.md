@@ -16,7 +16,6 @@ A JavaScript project that randomly performs incorrect calculations 10% of the ti
 ## Technologies Used
 1. JavaScript
 2. Node.js
-3. prompt-sync
 
 ## How to Run
 node FaultyCalculator.js
